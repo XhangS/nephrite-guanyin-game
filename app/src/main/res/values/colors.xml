@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingDefaultResource">
+    <color name="primary_dark">#5D2906</color>
+    <color name="primary">#8B4513</color>
+    <color name="accent">#D4A574</color>
+    <color name="background">#F5E6D3</color>
+    <color name="text_primary">#333333</color>
+</resources>
