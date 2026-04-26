@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">碾玉观音</string>
+    <string name="game_title">碾玉观音·命运的岔路</string>
+    <string name="start_game">开始游戏</string>
+    <string name="restart">重新开始</string>
+    <string name="chapter_title">第%d章：%s</string>
+    <string name="your_choice">你的选择：</string>
+    <string name="ending">结局</string>
+    <string name="ending_title">· %s ·</string>
+    <string name="continue_game">继续</string>
+</resources>
